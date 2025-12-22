@@ -99,3 +99,18 @@ Created an issue on `org-social.el`:
 https://github.com/tanrax/org-social.el/issues/32
 
 Demonstrates errors I'm seeing when running `org-social-timeline` on Windows.
+
+** 
+:PROPERTIES:
+:ID: 2025-12-22T02:30:45-0800
+:TAGS: 
+:CLIENT: org-social.el
+:GROUP: Emacs https://relay.org-social.org
+:MOOD: 
+:END:
+
+Created an issue on `org-social.el`:
+
+https://github.com/tanrax/org-social.el/issues/32
+
+Demonstrates errors I'm seeing when running `org-social-timeline` on Windows.
