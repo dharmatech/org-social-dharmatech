@@ -210,3 +210,21 @@ Emacs client: https://youtu.be/IvONSGowBrE
 :MOOD: 🫡
 :END:
 
+
+** 2026-12-29T14:07:53-0800
+:PROPERTIES:
+:TAGS: 
+:CLIENT: org-social.el
+:GROUP: Org Social https://relay.org-social.org
+:MOOD: 
+:END:
+
+Hey y'all 🙋‍♂️
+
+The timeline seems to hide recent posts written in a time zone ahead of yours.
+I'm in PST, so posts from Spain take 9 hours to show up.
+
+[[org-social:https://host.org-social.org/il_tessitore/social.org][il_tessitore]] replied to me today.
+I saw it on org-social.org, but not in my timeline.
+
+[[org-social:https://host.org-social.org/andros/social.org][andros]] I've emailed you the details and a fix. 🤝
