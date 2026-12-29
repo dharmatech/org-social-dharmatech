@@ -47,3 +47,11 @@
 #+FOLLOW: https://teletyp.ist/social.org
 
 * Posts
+** 2026-12-29T11:17:46-0800
+:PROPERTIES:
+:CLIENT: org-social.el
+:REPLY_TO: https://host.org-social.org/andros/social.org#2026-12-25T09:00:00+0100
+:MOOD: 😁
+:END:
+
+
