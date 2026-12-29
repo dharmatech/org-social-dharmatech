@@ -45,6 +45,7 @@
 #+FOLLOW: https://snoozetown.org/social.org
 #+FOLLOW: https://plaindrops.de/social.org
 #+FOLLOW: https://teletyp.ist/social.org
+#+FOLLOW: https://host.org-social.org/il_tessitore/social.org
 
 * Posts
 ** 2026-12-29T11:17:46-0800
@@ -98,3 +99,46 @@ Sharing here because org-social has been hugely influential on its design and im
 Thank you [[org-social:https://host.org-social.org/andros/social.org][andros]] for org-social. 🤝
 
 Suggestions welcome!
+
+** 2026-12-29T12:03:24-0800
+:PROPERTIES:
+:CLIENT: org-social.el
+:REPLY_TO: https://host.org-social.org/adamdh/social.org#2026-12-04T09:34:41-0600
+:MOOD: ❤️
+:END:
+
+
+** 2026-12-29T12:03:44-0800
+:PROPERTIES:
+:CLIENT: org-social.el
+:REPLY_TO: https://host.org-social.org/andros/social.org#2026-12-04T17:03:11+0100
+:MOOD: 👍
+:END:
+
+
+** 2026-12-29T12:04:01-0800
+:PROPERTIES:
+:TAGS: 
+:CLIENT: org-social.el
+:REPLY_TO: https://host.org-social.org/il_tessitore/social.org#2026-12-04T23:10:33+0100
+:MOOD: 
+:END:
+
+Hey il_tessitore 🙋‍♂️
+
+I'm experimenting with something called kremvax:
+
+https://github.com/dharmatech/kremvax
+
+It's exploring USENET-style groups on nostr.
+
+There's an emacs client:
+
+https://github.com/dharmatech/kremvax.el
+
+Videos (both show earlier versions):
+
+Rust client: https://youtu.be/5kWfXyxurDI
+
+Emacs client: https://youtu.be/IvONSGowBrE
+
