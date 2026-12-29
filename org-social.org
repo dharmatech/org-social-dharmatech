@@ -67,3 +67,34 @@
 Merry Christmas tanrax 🙋‍♂️🌲
 
 Thank you for org-social!
+
+** 2026-12-29T11:43:20-0800
+:PROPERTIES:
+:TAGS: 
+:CLIENT: org-social.el
+:MOOD: 
+:END:
+
+Hey y'all 🙋‍♂️
+
+Kremvax is an experiment in having USENET-style group discussions on the nostr decentralized protocol.
+It's currently in alpha.
+
+https://github.com/dharmatech/kremvax
+
+The main project includes a graphical client written in Rust.
+
+There's also an Emacs client, which interfaces with Kremvax via the CLI:
+
+https://github.com/dharmatech/kremvax.el
+
+Videos (these show earlier versions):
+
+Rust client:  https://youtu.be/5kWfXyxurDI
+
+Emacs client: https://youtu.be/IvONSGowBrE
+
+Sharing here because org-social has been hugely influential on its design and implementation.
+Thank you [[org-social:https://host.org-social.org/andros/social.org][andros]] for org-social. 🤝
+
+Suggestions welcome!
