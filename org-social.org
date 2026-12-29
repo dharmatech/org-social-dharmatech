@@ -142,3 +142,47 @@ Rust client: https://youtu.be/5kWfXyxurDI
 
 Emacs client: https://youtu.be/IvONSGowBrE
 
+
+** 2026-12-29T12:13:32-0800
+:PROPERTIES:
+:CLIENT: org-social.el
+:REPLY_TO: https://emillo.net/social.org#2025-08-16T12:28:27+02:00
+:MOOD: ❤️
+:END:
+
+
+** 2026-12-29T12:13:54-0800
+:PROPERTIES:
+:CLIENT: org-social.el
+:REPLY_TO: https://host.org-social.org/andros/social.org#2025-08-18T11:35:23+0200
+:MOOD: 👍
+:END:
+
+** 2026-12-29T12:15:54-0800
+:PROPERTIES:
+:TAGS: 
+:CLIENT: org-social.el
+:REPLY_TO: https://emillo.net/social.org#2025-08-16T12:28:27+02:00
+:MOOD: 
+:END:
+
+Hey emillo 🙋‍♂️
+
+I miss USENET too. 😁
+
+You mentioned nostr at the end.
+
+I'm experimenting with USENET style groups on nostr:
+
+https://github.com/dharmatech/kremvax
+
+There's an Emacs client:
+
+https://github.com/dharmatech/kremvax.el
+
+Videos (both show earlier versions):
+
+Rust client: https://youtu.be/5kWfXyxurDI
+
+Emacs client: https://youtu.be/IvONSGowBrE
+
