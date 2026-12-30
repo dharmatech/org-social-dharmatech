@@ -239,7 +239,7 @@ I saw it on org-social.org, but not in my timeline.
 :MOOD: 
 :END:
 
-Hey il_lessitore 🙋‍♂️
+Hey Pablo 🙋‍♂️
 
 Great to see folks discussing nostr here on org-social.
 
