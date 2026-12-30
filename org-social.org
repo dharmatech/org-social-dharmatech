@@ -275,9 +275,7 @@ Any suggestions welcome! 👍
 :MOOD: 
 :END:
 
-#+begin_quote
-I keep using `nak` instead—even from within Emacs.
-#+end_quote
+> I keep using `nak` instead—even from within Emacs.
 
 I didn't know about `nak`.
 
@@ -293,9 +291,7 @@ https://github.com/fiatjaf/nak
 :MOOD: 
 :END:
 
-#+begin_quote
-In any case, I’m very curious to see what will emerge from the intersection of Nostr and FIPS.
-#+end_quote
+> In any case, I’m very curious to see what will emerge from the intersection of Nostr and FIPS.
 
 I also hadn't seen FIPS yet. Thank you!
 
