@@ -266,3 +266,21 @@ Any suggestions welcome! 👍
 :MOOD: 🤝
 :END:
 
+
+** 2026-12-30T12:18:00-0800
+:PROPERTIES:
+:TAGS: 
+:CLIENT: org-social.el
+:REPLY_TO: https://host.org-social.org/il_tessitore/social.org#2026-12-30T11:53:33+0100
+:MOOD: 
+:END:
+
+#+begin_quote
+I keep using `nak` instead—even from within Emacs.
+#+end_quote
+
+I didn't know about `nak`.
+
+Thank you for pointing it out!
+
+https://github.com/fiatjaf/nak
