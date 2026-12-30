@@ -284,3 +284,19 @@ I didn't know about `nak`.
 Thank you for pointing it out!
 
 https://github.com/fiatjaf/nak
+
+** 2026-12-30T12:21:09-0800
+:PROPERTIES:
+:TAGS: 
+:CLIENT: org-social.el
+:REPLY_TO: https://host.org-social.org/il_tessitore/social.org#2026-12-30T11:53:33+0100
+:MOOD: 
+:END:
+
+#+begin_quote
+In any case, I’m very curious to see what will emerge from the intersection of Nostr and FIPS.
+#+end_quote
+
+I also hadn't seen FIPS yet. Thank you!
+
+https://github.com/jmcorgan/fips
