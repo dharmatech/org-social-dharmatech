@@ -296,3 +296,11 @@ https://github.com/fiatjaf/nak
 I also hadn't seen FIPS yet. Thank you!
 
 https://github.com/jmcorgan/fips
+
+** 2026-12-30T14:57:10-0800
+:PROPERTIES:
+:CLIENT: org-social.el
+:REPLY_TO: https://host.org-social.org/il_tessitore/social.org#2026-12-30T22:40:59+0100
+:MOOD: 👍
+:END:
+
