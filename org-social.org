@@ -314,3 +314,11 @@ https://github.com/jmcorgan/fips
 :END:
 
 Thank you for the references to pyramid and Concord! 🙋‍♂️
+
+** 2026-12-31T14:18:47-0800
+:PROPERTIES:
+:CLIENT: org-social.el
+:REPLY_TO: https://pablomurad.com/social.org#2026-12-30T21:57:11-03:00
+:MOOD: 🤔
+:END:
+
