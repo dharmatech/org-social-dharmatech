@@ -46,9 +46,11 @@
 #+FOLLOW: https://plaindrops.de/social.org
 #+FOLLOW: https://teletyp.ist/social.org
 #+FOLLOW: https://host.org-social.org/il_tessitore/social.org
+#+FOLLOW: https://quriousquest.deed.page/social.org
 
 #+FOLLOW: ali https://host.org-social.org/ali/social.org
 #+FOLLOW: adamdh https://host.org-social.org/adamdh/social.org
+
 * Posts
 ** 2026-12-29T11:17:46-0800
 :PROPERTIES:
@@ -320,5 +322,14 @@ Thank you for the references to pyramid and Concord! 🙋‍♂️
 :CLIENT: org-social.el
 :REPLY_TO: https://pablomurad.com/social.org#2026-12-30T21:57:11-03:00
 :MOOD: 🤔
+:END:
+
+
+
+** 2026-12-31T18:55:09-0800
+:PROPERTIES:
+:CLIENT: org-social.el
+:REPLY_TO: https://host.org-social.org/andros/social.org#2027-01-01T00:00:00+0100
+:MOOD: 🥳
 :END:
 
